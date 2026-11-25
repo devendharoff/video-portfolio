@@ -2,6 +2,8 @@
 
 A premium, interactive developer portfolio website built using Next.js, Tailwind CSS, GSAP, and Framer Motion. Featuring physics-based smooth scrolling, responsive card structures, and a multi-language interactive logo loader.
 
+Off Campus code: 8E9JM5
+
 ## 🌐 Live Website
 
 Explore the live site: https://devender-video-portfolio.vercel.app/
